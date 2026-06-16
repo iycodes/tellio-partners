@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Tellio Partners Business Detail</title>
+	
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<script id="tailwind-config">
+		tailwind.config = {
+			darkMode: "class",
+			theme: {
+				extend: {
+					colors: {
+						"partner-primary": "#169c23",
+						"partner-primary-dark": "#0f6f1a",
+						"partner-primary-soft": "#edf9ef",
+						"partner-nav-dark": "#2a2d28",
+						"partner-mint": "#dff7e5",
+						"partner-bg": "#f6f8f6",
+						"partner-warm": "#fbfbf7",
+						"partner-surface": "#ffffff",
+						"partner-text": "#20251f",
+						"partner-muted": "#6f776c",
+						"partner-line": "#e3e8df",
+						"partner-amber": "#f4b740",
+						"partner-blue": "#5f7f9c",
+						"partner-coral": "#f06449"
+					},
+					fontFamily: {
+						headline: ["Sora", "sans-serif"],
+						display: ["Sora", "sans-serif"],
+						body: ["Manrope", "sans-serif"],
+						label: ["Manrope", "sans-serif"]
+					},
+					borderRadius: {
+						"partner-sm": "0.875rem",
+						"partner-md": "1.25rem",
+						"partner-lg": "1.5rem",
+						"partner-xl": "2rem",
+						"partner-full": "9999px"
+					},
+					boxShadow: {
+						"partner-card": "0 22px 60px rgba(25, 42, 29, 0.08)",
+						"partner-nav": "0 24px 70px rgba(0, 0, 0, 0.24)",
+						"partner-drawer": "0 34px 110px rgba(0, 0, 0, 0.42)",
+						"partner-green": "0 16px 38px rgba(22, 156, 35, 0.28)"
+					},
+					backgroundImage: {
+						"partner-page": "radial-gradient(circle at 94% 4%, rgba(22, 156, 35, 0.09), transparent 28%), radial-gradient(circle at 3% 86%, rgba(95, 127, 156, 0.12), transparent 26%)",
+						"partner-nav": "radial-gradient(circle at 12% 0%, rgba(22, 156, 35, 0.22), transparent 24%), linear-gradient(145deg, rgba(255, 255, 255, 0.1), transparent 34%)",
+						"partner-soft-card": "radial-gradient(circle at 88% 0%, rgba(22, 156, 35, 0.15), transparent 30%), linear-gradient(135deg, #ffffff, #edf9ef)"
+					}
+				}
+			}
+		};
+	</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+		<style>
+			* { box-sizing: border-box; }
+			button, input, textarea, select { font: inherit; }
+			.nav-toggle { position: fixed; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+			.topbar { transition: transform 0.72s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.48s ease, box-shadow 0.28s ease; }
+			.topbar.nav-hidden { opacity: 0; pointer-events: none; transform: translateY(calc(-100% - 34px)); }
+			.mobile-menu-button span { width: 18px; height: 2px; border-radius: 999px; background: #ffffff; }
+			.qr-art { background: linear-gradient(90deg,#20251f 12px,transparent 12px) 0 0/24px 24px, linear-gradient(#20251f 12px,transparent 12px) 0 0/24px 24px, #fff; }
+		.nav-link span:first-child {
+			display: inline-flex;
+			align-items: center;
+			gap: 10px;
+		}
+
+		.nav-link.active .nav-dot {
+			background: #ffffff;
+			box-shadow:
+				0 0 0 3px rgba(255, 255, 255, 0.18),
+				0 0 18px rgba(255, 255, 255, 0.72);
+			animation: activeNavDotPulse 1.8s ease-in-out infinite;
+		}
+
+		@keyframes activeNavDotPulse {
+			0%, 100% { transform: scale(1); box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.18), 0 0 16px rgba(255, 255, 255, 0.62); }
+			50% { transform: scale(1.18); box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.12), 0 0 24px rgba(255, 255, 255, 0.9); }
+		}
+
+		</style>
+	</head>
+	<body class="min-h-screen bg-partner-bg bg-partner-page font-body text-partner-text">
+		<div class="partner-shell">
+			<header class="topbar sticky top-4 z-10 mx-auto mt-4 flex w-[min(calc(100%-36px),1260px)] items-center justify-between gap-[18px] overflow-hidden rounded-[28px] border border-white/10 bg-partner-nav bg-partner-nav-dark/95 px-4 py-3 shadow-partner-nav backdrop-blur-xl max-[1100px]:flex-wrap max-[1100px]:items-start max-md:top-2.5 max-md:mt-2.5 max-md:w-[calc(100%-20px)] max-md:flex-row max-md:items-center max-md:px-3 max-md:py-3">
+				<div class="brand-lockup relative z-[1] flex items-center gap-3"><div class="logo-mark grid h-[50px] w-[50px] place-items-center max-md:h-[34px] max-md:w-[34px]"><img class="h-[46px] w-[46px] object-contain max-md:h-6 max-md:w-6" src="../../static/emblem.svg" alt="Tellio emblem" /></div><div class="brand-text"><strong class="block font-headline text-lg tracking-[-0.03em] text-white">Tellio</strong><span class="mt-0.5 block text-xs font-extrabold text-white/70">Partners</span></div></div>
+				<nav class="desktop-nav relative z-[1] flex min-w-0 flex-1 justify-center max-[1100px]:order-3 max-[1100px]:w-full max-[1100px]:flex-[0_0_100%] max-md:hidden" aria-label="Partner navigation"><ul class="nav-list flex flex-wrap justify-center gap-1.5 p-0 list-none"><li><a class="nav-link relative flex items-center justify-between gap-2.5 rounded-full border border-transparent px-3.5 py-2.5 text-[13px] font-extrabold text-white/75 no-underline transition hover:-translate-y-px hover:border-white/10 hover:bg-white/10 hover:text-white" href="home.html"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Overview</span></a></li><li><a class="nav-link relative flex items-center justify-between gap-2.5 rounded-full border border-transparent px-3.5 py-2.5 text-[13px] font-extrabold text-white/75 no-underline transition hover:-translate-y-px hover:border-white/10 hover:bg-white/10 hover:text-white" href="referrals.html"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Referrals</span></a></li><li><a class="nav-link active relative flex items-center justify-between gap-2.5 rounded-full border border-white/15 bg-partner-primary px-3.5 py-2.5 text-[13px] font-extrabold text-white no-underline shadow-partner-green" href="businesses.html"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Businesses</span></a></li><li><a class="nav-link relative flex items-center justify-between gap-2.5 rounded-full border border-transparent px-3.5 py-2.5 text-[13px] font-extrabold text-white/75 no-underline transition hover:-translate-y-px hover:border-white/10 hover:bg-white/10 hover:text-white" href="earnings.html"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Earnings</span></a></li><li><a class="nav-link relative flex items-center justify-between gap-2.5 rounded-full border border-transparent px-3.5 py-2.5 text-[13px] font-extrabold text-white/75 no-underline transition hover:-translate-y-px hover:border-white/10 hover:bg-white/10 hover:text-white" href="#"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Resources</span></a></li><li><a class="nav-link relative flex items-center justify-between gap-2.5 rounded-full border border-transparent px-3.5 py-2.5 text-[13px] font-extrabold text-white/75 no-underline transition hover:-translate-y-px hover:border-white/10 hover:bg-white/10 hover:text-white" href="#"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Settings</span></a></li></ul></nav>
+				<div class="topbar-actions relative z-[1] flex items-center gap-3 max-md:hidden"><div class="profile-chip inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-2 text-xs font-black text-white/85"><span class="profile-avatar grid h-6 w-6 place-items-center rounded-full bg-partner-primary text-[10px] font-black text-white">AF</span> Afanoro Growth</div></div>
+				<label class="mobile-menu-button hidden h-11 w-11 flex-none cursor-pointer flex-col items-center justify-center gap-1 rounded-2xl border border-white/15 bg-white/10 max-md:inline-flex" for="partner-mobile-nav" aria-label="Open partner navigation"><span></span><span></span><span></span></label>
+			</header>
+			<main class="content mx-auto w-[min(100%,1260px)] px-[34px] pb-14 pt-[34px] max-md:px-[18px] max-md:pb-11">
+				<a class="back-link" href="businesses.html">Back to referred businesses</a>
+				<section class="profile-band">
+					<div class="profile-head flex items-center justify-between gap-4 border-b border-partner-line bg-partner-soft-card p-6">
+						<div class="profile-title flex items-center gap-3.5 max-md:flex-col max-md:items-start">
+							<div class="business-avatar grid h-[72px] w-[72px] flex-none place-items-center rounded-3xl bg-partner-primary text-2xl font-black text-white">ML</div>
+							<div><h2 class="m-0 font-headline text-[clamp(34px,4vw,52px)] leading-none tracking-[-0.058em]">Maison Lagos</h2><p>Hotel • Referred by FANORO25 • Trial ends in 4 days</p></div>
+						</div>
+						<div class="profile-actions flex flex-wrap items-center justify-end gap-2.5">
+							<span class="status-pill trial inline-flex w-max items-center rounded-full bg-partner-amber/15 px-2.5 py-2 text-xs font-black text-[#7a570f]">Trial follow-up</span>
+							<button class="ghost-button cursor-pointer rounded-[14px] border border-partner-line bg-white px-4 py-3 text-[13px] font-black text-partner-text" type="button">Copy referral link</button>
+							<a class="primary-button cursor-pointer rounded-[14px] border-0 bg-partner-primary px-4 py-3 text-[13px] font-black text-white no-underline shadow-[0_16px_34px_rgba(22,156,35,0.2)]" href="https://wa.me/2348012345678?text=Hi%20Tellio%2C%20I%20need%20help%20with%20a%20partner%20referral." target="_blank" rel="noreferrer">WhatsApp Tellio</a>
+						</div>
+					</div>
+				</section>
+				<div class="summary-grid mb-4 grid grid-cols-4 gap-3.5 max-[1100px]:grid-cols-2 max-md:grid-cols-1">
+					<div class="summary-card rounded-3xl border border-partner-line bg-white p-[18px] shadow-partner-card"><span>Plan</span><div class="summary-value mt-[18px] font-headline text-[34px] tracking-[-0.05em]">Trial</div></div>
+					<div class="summary-card rounded-3xl border border-partner-line bg-white p-[18px] shadow-partner-card"><span>Trial status</span><div class="summary-value mt-[18px] font-headline text-[34px] tracking-[-0.05em]">4 days</div></div>
+					<div class="summary-card rounded-3xl border border-partner-line bg-white p-[18px] shadow-partner-card"><span>Subscription</span><div class="summary-value mt-[18px] font-headline text-[34px] tracking-[-0.05em]">Pending</div></div>
+					<div class="summary-card rounded-3xl border border-partner-line bg-white p-[18px] shadow-partner-card"><span>Commission rate</span><div class="summary-value mt-[18px] font-headline text-[34px] tracking-[-0.05em]">15%</div></div>
+					<div class="summary-card rounded-3xl border border-partner-line bg-white p-[18px] shadow-partner-card"><span>Commission earned</span><div class="summary-value mt-[18px] font-headline text-[34px] tracking-[-0.05em]">₦0</div></div>
+					<div class="summary-card rounded-3xl border border-partner-line bg-white p-[18px] shadow-partner-card"><span>Last payment</span><div class="summary-value mt-[18px] font-headline text-[34px] tracking-[-0.05em]">None</div></div>
+				</div>
+				<div class="detail-grid grid grid-cols-[minmax(0,1fr)_330px] items-start gap-[18px] max-[1100px]:grid-cols-1">
+					<section class="panel overflow-hidden rounded-3xl border border-partner-line bg-white shadow-partner-card">
+						<div class="panel-head flex items-start justify-between gap-4 border-b border-partner-line px-5 py-[18px]"><h3>Referral journey</h3><p>Transparent progress from referral to commission payout.</p></div>
+						<div class="timeline grid gap-3 p-5">
+							<div class="timeline-step flex items-start gap-3.5 rounded-[18px] border border-partner-line bg-[#fbfdfb] p-3.5"><div class="timeline-dot">1</div><div class="timeline-body"><div class="timeline-title">Referred</div><div class="timeline-meta">May 28, 2026 • Maison Lagos opened Tellio through your referral link.</div></div></div>
+							<div class="timeline-step flex items-start gap-3.5 rounded-[18px] border border-partner-line bg-[#fbfdfb] p-3.5"><div class="timeline-dot">2</div><div class="timeline-body"><div class="timeline-title">Signed up</div><div class="timeline-meta">May 29, 2026 • Business account created and attributed to FANORO25.</div></div></div>
+							<div class="timeline-step pending"><div class="timeline-dot">3</div><div class="timeline-body"><div class="timeline-title">Trial in progress</div><div class="timeline-meta">Trial ends in 4 days. 42 reviews collected so far, which is a strong activation signal.</div></div></div>
+							<div class="timeline-step waiting"><div class="timeline-dot">4</div><div class="timeline-body"><div class="timeline-title">Paid subscription not started</div><div class="timeline-meta">Commission becomes available only after successful subscription payment.</div></div></div>
+							<div class="timeline-step waiting"><div class="timeline-dot">5</div><div class="timeline-body"><div class="timeline-title">Commission pending</div><div class="timeline-meta">Expected commission: 15% after first paid subscription payment.</div></div></div>
+						</div>
+					</section>
+					<aside class="panel overflow-hidden rounded-3xl border border-partner-line bg-white shadow-partner-card">
+						<div class="panel-head flex items-start justify-between gap-4 border-b border-partner-line px-5 py-[18px]"><h3>Notes</h3><p>Tellio-visible context for this referral.</p></div>
+						<div class="note-list grid gap-2.5 p-5">
+							<div class="note-item flex items-start gap-3 rounded-[18px] border border-partner-line bg-[#fbfdfb] p-3.5"><div class="note-mark"></div><div><strong>Follow-up timing</strong><span>Reach out before trial ends. They are actively collecting reviews and may convert.</span></div></div>
+							<div class="note-item flex items-start gap-3 rounded-[18px] border border-partner-line bg-[#fbfdfb] p-3.5"><div class="note-mark"></div><div><strong>Tellio note</strong><span>Hotel asked about Instagram review monitoring and weekly summaries.</span></div></div>
+							<a class="ghost-button cursor-pointer rounded-[14px] border border-partner-line bg-white px-4 py-3 text-center text-[13px] font-black text-partner-text no-underline" href="https://wa.me/2348012345678?text=Hi%20Tellio%2C%20I%20want%20to%20share%20an%20update%20about%20a%20partner%20referral." target="_blank" rel="noreferrer">Share update on WhatsApp</a>
+						</div>
+					</aside>
+				</div>
+			</main>
+		</div>
+		<script>
+			(() => {
+				const nav = document.querySelector('.topbar');
+				let lastY = window.scrollY;
+				let ticking = false;
+
+				const updateNav = () => {
+					const currentY = window.scrollY;
+					const delta = currentY - lastY;
+
+					if (currentY < 180) {
+						nav?.classList.remove('nav-hidden');
+					} else if (delta > 14) {
+						nav?.classList.add('nav-hidden');
+					} else if (delta < -14) {
+						nav?.classList.remove('nav-hidden');
+					}
+
+					lastY = currentY;
+					ticking = false;
+				};
+
+				window.addEventListener('scroll', () => {
+					if (!ticking) {
+						window.requestAnimationFrame(updateNav);
+						ticking = true;
+					}
+				}, { passive: true });
+			})();
+		</script>
+	</body>
+</html>

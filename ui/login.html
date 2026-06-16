@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Tellio Partners Login</title>
+	
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<script id="tailwind-config">
+		tailwind.config = {
+			darkMode: "class",
+			theme: {
+				extend: {
+					colors: {
+						"partner-primary": "#169c23",
+						"partner-primary-dark": "#0f6f1a",
+						"partner-primary-soft": "#edf9ef",
+						"partner-nav-dark": "#2a2d28",
+						"partner-mint": "#dff7e5",
+						"partner-bg": "#f6f8f6",
+						"partner-warm": "#fbfbf7",
+						"partner-surface": "#ffffff",
+						"partner-text": "#20251f",
+						"partner-muted": "#6f776c",
+						"partner-line": "#e3e8df",
+						"partner-amber": "#f4b740",
+						"partner-blue": "#5f7f9c",
+						"partner-coral": "#f06449"
+					},
+					fontFamily: {
+						headline: ["Sora", "sans-serif"],
+						display: ["Sora", "sans-serif"],
+						body: ["Manrope", "sans-serif"],
+						label: ["Manrope", "sans-serif"]
+					},
+					borderRadius: {
+						"partner-sm": "0.875rem",
+						"partner-md": "1.25rem",
+						"partner-lg": "1.5rem",
+						"partner-xl": "2rem",
+						"partner-full": "9999px"
+					},
+					boxShadow: {
+						"partner-card": "0 22px 60px rgba(25, 42, 29, 0.08)",
+						"partner-nav": "0 24px 70px rgba(0, 0, 0, 0.24)",
+						"partner-drawer": "0 34px 110px rgba(0, 0, 0, 0.42)",
+						"partner-green": "0 16px 38px rgba(22, 156, 35, 0.28)"
+					},
+					backgroundImage: {
+						"partner-page": "radial-gradient(circle at 94% 4%, rgba(22, 156, 35, 0.09), transparent 28%), radial-gradient(circle at 3% 86%, rgba(95, 127, 156, 0.12), transparent 26%)",
+						"partner-nav": "radial-gradient(circle at 12% 0%, rgba(22, 156, 35, 0.22), transparent 24%), linear-gradient(145deg, rgba(255, 255, 255, 0.1), transparent 34%)",
+						"partner-soft-card": "radial-gradient(circle at 88% 0%, rgba(22, 156, 35, 0.15), transparent 30%), linear-gradient(135deg, #ffffff, #edf9ef)"
+					}
+				}
+			}
+		};
+	</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<style>
+			* { box-sizing: border-box; }
+			button, input { font: inherit; }
+			.partner-login-page::before,
+			.partner-login-page::after,
+			.story-panel::after,
+			.portal-chip::before { position: absolute; content: ""; }
+			.partner-login-page::before { top: -170px; right: -140px; width: 460px; height: 460px; border-radius: 999px; background: rgba(22, 156, 35, 0.1); }
+			.partner-login-page::after { bottom: -190px; left: -130px; width: 470px; height: 470px; border-radius: 999px; background: rgba(95, 127, 156, 0.12); }
+			.story-panel::after { right: -72px; bottom: -92px; width: 300px; height: 300px; border: 1px solid rgba(22, 156, 35, 0.16); border-radius: 999px; background: rgba(22, 156, 35, 0.05); }
+			.portal-chip::before { position: static; width: 7px; height: 7px; border-radius: 999px; background: #169c23; }
+		</style>
+	</head>
+	<body class="min-h-screen bg-partner-bg font-body text-partner-text">
+		<main class="partner-login-page relative grid min-h-screen place-items-center overflow-hidden bg-[radial-gradient(circle_at_18%_16%,rgba(22,156,35,0.13),transparent_28%),radial-gradient(circle_at_84%_78%,rgba(95,127,156,0.14),transparent_28%),linear-gradient(135deg,#f6f8f6_0%,#fbfbf7_48%,#edf9ef_100%)] px-[18px] py-[34px] max-[620px]:p-3.5">
+			<section class="login-shell relative z-[1] grid w-[min(100%,1120px)] grid-cols-[minmax(0,1.08fr)_430px] overflow-hidden rounded-[32px] border border-partner-line/90 bg-white/75 shadow-[0_28px_90px_rgba(25,42,29,0.13)] backdrop-blur-xl max-[900px]:grid-cols-1 max-[620px]:rounded-3xl" aria-label="Tellio partner sign in">
+				<div class="story-panel relative min-h-[650px] bg-[linear-gradient(145deg,rgba(22,156,35,0.1),rgba(255,255,255,0.7)),linear-gradient(180deg,#ffffff_0%,#f1f9f3_100%)] p-[42px] max-[900px]:min-h-0 max-[900px]:p-7">
+					<div class="brand-top flex items-center justify-between gap-[18px] max-[620px]:flex-col max-[620px]:items-start">
+						<div class="brand-lockup relative z-[1] flex items-center gap-3">
+							<div class="logo-mark grid h-11 w-11 place-items-center rounded-[15px] border border-partner-primary/20 bg-white shadow-[0_12px_30px_rgba(22,156,35,0.12)]">
+								<img class="h-[27px] w-[27px] object-contain" src="../../static/emblem.svg" alt="Tellio emblem" />
+							</div>
+							<div class="brand-name font-headline text-xl font-bold tracking-[-0.03em]">Tellio Partners</div>
+						</div>
+						<div class="portal-chip relative inline-flex items-center gap-2 rounded-full border border-partner-primary/20 bg-partner-primary-soft px-3 py-2 text-xs font-black text-partner-primary-dark">Partner portal</div>
+					</div>
+
+					<div class="story-copy relative z-[1] mt-[94px] max-w-[560px] max-[900px]:mt-[58px] max-[900px]:pb-40 max-[620px]:pb-0">
+						<p class="eyebrow mb-4 text-xs font-black uppercase tracking-[0.18em] text-partner-primary">Referrals, earnings, progress</p>
+						<h1 class="m-0 font-headline text-[clamp(40px,5vw,66px)] font-bold leading-[0.98] tracking-[-0.06em]">Track the businesses you bring to Tellio.</h1>
+						<p class="mt-6 max-w-[470px] text-base font-semibold leading-7 text-partner-muted">
+							Sign in to see referred businesses, trial progress, commission status, payout
+							history, and the next relationships worth following up on.
+						</p>
+					</div>
+
+					<div class="partner-stats absolute bottom-[42px] left-[42px] right-[42px] z-[1] grid grid-cols-3 gap-3 max-[900px]:bottom-7 max-[900px]:left-7 max-[900px]:right-7 max-[620px]:relative max-[620px]:inset-auto max-[620px]:mt-[34px] max-[620px]:grid-cols-1" aria-label="Partner highlights">
+						<div class="stat-card flex min-h-28 flex-col items-start justify-between rounded-[20px] border border-partner-line/85 bg-white/80 p-4">
+							<span class="text-xs font-extrabold text-partner-muted">Businesses referred</span>
+							<div class="stat-value font-headline text-[28px] font-bold tracking-[-0.05em]">18</div>
+						</div>
+						<div class="stat-card flex min-h-28 flex-col items-start justify-between rounded-[20px] border border-partner-line/85 bg-white/80 p-4">
+							<span class="text-xs font-extrabold text-partner-muted">Paid conversions</span>
+							<div class="stat-value font-headline text-[28px] font-bold tracking-[-0.05em]">7</div>
+						</div>
+						<div class="stat-card flex min-h-28 flex-col items-start justify-between rounded-[20px] border border-partner-line/85 bg-white/80 p-4">
+							<span class="text-xs font-extrabold text-partner-muted">Pending commission</span>
+							<div class="stat-value font-headline text-[28px] font-bold tracking-[-0.05em]">₦84k</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="form-panel grid content-center bg-white/95 px-[38px] py-11 max-[900px]:px-6 max-[900px]:py-[30px]">
+					<div class="form-head mb-[30px] flex items-center justify-between gap-4 max-[620px]:flex-col max-[620px]:items-start">
+						<div>
+							<h2 class="m-0 font-headline text-[31px] font-bold tracking-[-0.055em]">Welcome back.</h2>
+							<p class="mt-2 text-sm font-bold leading-6 text-partner-muted">Use the partner credentials issued by Tellio.</p>
+						</div>
+					</div>
+
+					<div class="state-card mb-[22px] flex items-center gap-2.5 rounded-[18px] border border-partner-primary/15 bg-partner-primary-soft p-3">
+						<div class="state-icon grid h-[38px] w-[38px] flex-none place-items-center rounded-[14px] bg-white font-black text-partner-primary">SSO</div>
+						<div>
+							<strong class="block font-headline text-[13px]">Partner access is secured by Tellio.</strong>
+							<span class="mt-0.5 block text-xs font-bold text-partner-muted">This mock represents the direct partner login before SSO handoff.</span>
+						</div>
+					</div>
+
+					<form>
+						<div class="field mb-4">
+							<label class="mb-2 block text-xs font-black text-partner-muted" for="email">Email address</label>
+							<input class="w-full rounded-2xl border border-partner-line bg-[#fbfdfb] px-[15px] py-[15px] text-base font-bold text-partner-text outline-0 transition focus:border-partner-primary/45 focus:bg-white focus:shadow-[0_0_0_5px_rgba(22,156,35,0.08)]" id="email" type="email" value="hello@afanoro.co" autocomplete="email" />
+						</div>
+						<div class="field mb-4">
+							<label class="mb-2 block text-xs font-black text-partner-muted" for="password">Password</label>
+							<input class="w-full rounded-2xl border border-partner-line bg-[#fbfdfb] px-[15px] py-[15px] text-base font-bold text-partner-text outline-0 transition focus:border-partner-primary/45 focus:bg-white focus:shadow-[0_0_0_5px_rgba(22,156,35,0.08)]" id="password" type="password" value="tellio-partner" autocomplete="current-password" />
+						</div>
+						<button class="primary-button w-full cursor-pointer rounded-[17px] border-0 bg-partner-primary p-4 text-sm font-black text-white shadow-[0_18px_40px_rgba(22,156,35,0.22)] transition hover:bg-partner-primary-dark" type="button">Sign in to partner portal</button>
+						<button class="sso-button mt-3 w-full cursor-pointer rounded-[17px] border border-partner-line bg-white p-[15px] text-sm font-black text-partner-text" type="button">Continue through Tellio SSO</button>
+					</form>
+
+					<div class="help-row mt-[22px] flex items-center justify-between gap-3.5 text-[13px] font-bold text-partner-muted max-[620px]:flex-col max-[620px]:items-start">
+						<span>Having trouble accessing your partner account?</span>
+						<a class="font-black text-partner-primary-dark no-underline" href="https://wa.me/2348012345678?text=Hi%20Tellio%2C%20I%20need%20partner%20portal%20access." target="_blank" rel="noreferrer">WhatsApp +234 801 234 5678</a>
+					</div>
+
+					<div class="sso-preview mt-[26px] border-t border-partner-line pt-5">
+						<p class="m-0 text-xs font-bold leading-[1.65] text-partner-muted">
+							SSO waiting state copy: “Connecting your partner account” and “Preparing your
+							dashboard”. Failed sign-in should show retry and contact support actions.
+						</p>
+					</div>
+				</div>
+			</section>
+		</main>
+	</body>
+</html>

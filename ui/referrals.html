@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Tellio Partners Referrals</title>
+	
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<script id="tailwind-config">
+		tailwind.config = {
+			darkMode: "class",
+			theme: {
+				extend: {
+					colors: {
+						"partner-primary": "#169c23",
+						"partner-primary-dark": "#0f6f1a",
+						"partner-primary-soft": "#edf9ef",
+						"partner-nav-dark": "#2a2d28",
+						"partner-mint": "#dff7e5",
+						"partner-bg": "#f6f8f6",
+						"partner-warm": "#fbfbf7",
+						"partner-surface": "#ffffff",
+						"partner-text": "#20251f",
+						"partner-muted": "#6f776c",
+						"partner-line": "#e3e8df",
+						"partner-amber": "#f4b740",
+						"partner-blue": "#5f7f9c",
+						"partner-coral": "#f06449"
+					},
+					fontFamily: {
+						headline: ["Sora", "sans-serif"],
+						display: ["Sora", "sans-serif"],
+						body: ["Manrope", "sans-serif"],
+						label: ["Manrope", "sans-serif"]
+					},
+					borderRadius: {
+						"partner-sm": "0.875rem",
+						"partner-md": "1.25rem",
+						"partner-lg": "1.5rem",
+						"partner-xl": "2rem",
+						"partner-full": "9999px"
+					},
+					boxShadow: {
+						"partner-card": "0 22px 60px rgba(25, 42, 29, 0.08)",
+						"partner-nav": "0 24px 70px rgba(0, 0, 0, 0.24)",
+						"partner-drawer": "0 34px 110px rgba(0, 0, 0, 0.42)",
+						"partner-green": "0 16px 38px rgba(22, 156, 35, 0.28)"
+					},
+					backgroundImage: {
+						"partner-page": "radial-gradient(circle at 94% 4%, rgba(22, 156, 35, 0.09), transparent 28%), radial-gradient(circle at 3% 86%, rgba(95, 127, 156, 0.12), transparent 26%)",
+						"partner-nav": "radial-gradient(circle at 12% 0%, rgba(22, 156, 35, 0.22), transparent 24%), linear-gradient(145deg, rgba(255, 255, 255, 0.1), transparent 34%)",
+						"partner-soft-card": "radial-gradient(circle at 88% 0%, rgba(22, 156, 35, 0.15), transparent 30%), linear-gradient(135deg, #ffffff, #edf9ef)"
+					}
+				}
+			}
+		};
+	</script>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+		<style>
+			* { box-sizing: border-box; }
+			button, input, textarea, select { font: inherit; }
+			.nav-toggle { position: fixed; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+			.topbar { transition: transform 0.72s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.48s ease, box-shadow 0.28s ease; }
+			.topbar.nav-hidden { opacity: 0; pointer-events: none; transform: translateY(calc(-100% - 34px)); }
+			.mobile-menu-button span { width: 18px; height: 2px; border-radius: 999px; background: #ffffff; }
+			.qr-art { background: linear-gradient(90deg,#20251f 12px,transparent 12px) 0 0/24px 24px, linear-gradient(#20251f 12px,transparent 12px) 0 0/24px 24px, #fff; }
+		.nav-link span:first-child {
+			display: inline-flex;
+			align-items: center;
+			gap: 10px;
+		}
+
+		.nav-link.active .nav-dot {
+			background: #ffffff;
+			box-shadow:
+				0 0 0 3px rgba(255, 255, 255, 0.18),
+				0 0 18px rgba(255, 255, 255, 0.72);
+			animation: activeNavDotPulse 1.8s ease-in-out infinite;
+		}
+
+		@keyframes activeNavDotPulse {
+			0%, 100% { transform: scale(1); box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.18), 0 0 16px rgba(255, 255, 255, 0.62); }
+			50% { transform: scale(1.18); box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.12), 0 0 24px rgba(255, 255, 255, 0.9); }
+		}
+
+		</style>
+	</head>
+	<body class="min-h-screen bg-partner-bg bg-partner-page font-body text-partner-text">
+		<div class="partner-shell">
+			<input class="nav-toggle" id="partner-mobile-nav" type="checkbox" />
+			<header class="topbar sticky top-4 z-10 mx-auto mt-4 flex w-[min(calc(100%-36px),1260px)] items-center justify-between gap-[18px] overflow-hidden rounded-[28px] border border-white/10 bg-partner-nav bg-partner-nav-dark/95 px-4 py-3 shadow-partner-nav backdrop-blur-xl max-[1100px]:flex-wrap max-[1100px]:items-start max-md:top-2.5 max-md:mt-2.5 max-md:w-[calc(100%-20px)] max-md:flex-row max-md:items-center max-md:px-3 max-md:py-3">
+				<div class="brand-lockup relative z-[1] flex items-center gap-3">
+					<div class="logo-mark grid h-[50px] w-[50px] place-items-center max-md:h-[34px] max-md:w-[34px]"><img class="h-[46px] w-[46px] object-contain max-md:h-6 max-md:w-6" src="../../static/emblem.svg" alt="Tellio emblem" /></div>
+					<div class="brand-text"><strong class="block font-headline text-lg tracking-[-0.03em] text-white">Tellio</strong><span class="mt-0.5 block text-xs font-extrabold text-white/70">Partners</span></div>
+				</div>
+				<nav class="desktop-nav relative z-[1] flex min-w-0 flex-1 justify-center max-[1100px]:order-3 max-[1100px]:w-full max-[1100px]:flex-[0_0_100%] max-md:hidden" aria-label="Partner navigation">
+					<ul class="nav-list flex flex-wrap justify-center gap-1.5 p-0 list-none">
+						<li><a class="nav-link relative flex items-center justify-between gap-2.5 rounded-full border border-transparent px-3.5 py-2.5 text-[13px] font-extrabold text-white/75 no-underline transition hover:-translate-y-px hover:border-white/10 hover:bg-white/10 hover:text-white" href="home.html"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Overview</span></a></li>
+						<li><a class="nav-link active relative flex items-center justify-between gap-2.5 rounded-full border border-white/15 bg-partner-primary px-3.5 py-2.5 text-[13px] font-extrabold text-white no-underline shadow-partner-green" href="#"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Referrals</span></a></li>
+						<li><a class="nav-link relative flex items-center justify-between gap-2.5 rounded-full border border-transparent px-3.5 py-2.5 text-[13px] font-extrabold text-white/75 no-underline transition hover:-translate-y-px hover:border-white/10 hover:bg-white/10 hover:text-white" href="businesses.html"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Businesses</span></a></li>
+						<li><a class="nav-link relative flex items-center justify-between gap-2.5 rounded-full border border-transparent px-3.5 py-2.5 text-[13px] font-extrabold text-white/75 no-underline transition hover:-translate-y-px hover:border-white/10 hover:bg-white/10 hover:text-white" href="#"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Earnings</span></a></li>
+						<li><a class="nav-link relative flex items-center justify-between gap-2.5 rounded-full border border-transparent px-3.5 py-2.5 text-[13px] font-extrabold text-white/75 no-underline transition hover:-translate-y-px hover:border-white/10 hover:bg-white/10 hover:text-white" href="#"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Resources</span></a></li>
+						<li><a class="nav-link relative flex items-center justify-between gap-2.5 rounded-full border border-transparent px-3.5 py-2.5 text-[13px] font-extrabold text-white/75 no-underline transition hover:-translate-y-px hover:border-white/10 hover:bg-white/10 hover:text-white" href="#"><span><i class="nav-dot h-2 w-2 rounded-full bg-white/30"></i>Settings</span></a></li>
+					</ul>
+				</nav>
+				<div class="topbar-actions relative z-[1] flex items-center gap-3 max-md:hidden"><div class="profile-chip inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-2 text-xs font-black text-white/85"><span class="profile-avatar grid h-6 w-6 place-items-center rounded-full bg-partner-primary text-[10px] font-black text-white">AF</span> Afanoro Growth</div></div>
+				<label class="mobile-menu-button hidden h-11 w-11 flex-none cursor-pointer flex-col items-center justify-center gap-1 rounded-2xl border border-white/15 bg-white/10 max-md:inline-flex" for="partner-mobile-nav" aria-label="Open partner navigation"><span></span><span></span><span></span></label>
+			</header>
+			<main class="content mx-auto w-[min(100%,1260px)] px-[34px] pb-14 pt-[34px] max-md:px-[18px] max-md:pb-11">
+				<div class="page-header mb-5 flex items-center justify-between gap-6 max-md:flex-col max-md:items-start">
+					<div>
+						<p class="eyebrow mb-2 text-xs font-black uppercase tracking-[0.16em] text-partner-primary">Referral tools</p>
+						<h2 class="m-0 font-headline text-[clamp(34px,4vw,52px)] leading-none tracking-[-0.058em]">Share Tellio with the right businesses.</h2>
+						<p class="mt-3.5 max-w-[610px] text-[15px] font-semibold leading-7 text-partner-muted">Copy your partner link, download a QR card, prepare a ready-made message, or submit a business lead from one focused screen.</p>
+					</div>
+					<div class="header-actions flex flex-wrap items-center justify-end gap-2.5">
+						<button class="ghost-button cursor-pointer rounded-[14px] border border-partner-line bg-white px-4 py-3 text-[13px] font-black text-partner-text" type="button">Copy message</button>
+						<button class="primary-button cursor-pointer rounded-[14px] border-0 bg-partner-primary px-4 py-3 text-[13px] font-black text-white shadow-[0_16px_34px_rgba(22,156,35,0.2)]" type="button">Submit lead</button>
+					</div>
+				</div>
+
+				<div class="referral-grid grid grid-cols-[minmax(0,1fr)_390px] items-start gap-[18px] max-[1100px]:grid-cols-1">
+					<section>
+						<div class="hero-card relative overflow-hidden rounded-[30px] border border-partner-line bg-partner-soft-card p-[26px] shadow-partner-card">
+							<p class="eyebrow mb-2 text-xs font-black uppercase tracking-[0.16em] text-partner-primary">Your partner code</p>
+							<div class="hero-code relative z-[1] my-[18px] font-headline text-[clamp(54px,7vw,86px)] leading-[0.92] tracking-[-0.07em] text-partner-primary-dark">FANORO25</div>
+							<div class="copy-row relative z-[1] flex items-center gap-3 rounded-[20px] border border-dashed border-partner-primary/30 bg-white/80 p-3.5">
+								<div class="copy-link min-w-0 flex-1 [overflow-wrap:anywhere] text-[15px] font-black text-partner-primary-dark">https://dashboard.tellio.review/signup?ref=fanoro25</div>
+								<button class="icon-button grid h-[46px] w-[46px] place-items-center rounded-[14px] border border-partner-line bg-white p-0 text-[13px] font-black text-partner-text" type="button">↗</button>
+							</div>
+							<div class="share-row relative z-[1] mt-[18px] flex flex-wrap items-center gap-2.5">
+								<button class="share-chip rounded-full border border-partner-primary/15 bg-white px-3.5 py-2.5 text-[13px] font-black text-partner-text" type="button">WhatsApp</button>
+								<button class="share-chip rounded-full border border-partner-primary/15 bg-white px-3.5 py-2.5 text-[13px] font-black text-partner-text" type="button">Email</button>
+								<button class="share-chip rounded-full border border-partner-primary/15 bg-white px-3.5 py-2.5 text-[13px] font-black text-partner-text" type="button">Copy link</button>
+								<button class="share-chip rounded-full border border-partner-primary/15 bg-white px-3.5 py-2.5 text-[13px] font-black text-partner-text" type="button">Copy short pitch</button>
+							</div>
+						</div>
+
+						<div class="panel message-panel mt-[18px] rounded-[30px] border border-partner-line bg-white p-[22px] shadow-partner-card">
+							<div class="panel-head flex items-start justify-between gap-4 pb-4">
+								<div>
+									<h3 class="m-0 font-headline text-[17px] tracking-[-0.035em]">Suggested message</h3>
+									<p class="mt-1 text-xs font-bold text-partner-muted">A short partner-friendly message you can edit before sharing.</p>
+								</div>
+							</div>
+							<textarea class="min-h-[170px] w-full resize-y rounded-2xl border border-partner-line bg-[#fbfdfb] p-3.5 text-base font-bold leading-[1.65] text-partner-text outline-0">Hi {{business_name}}, I think Tellio could help you capture customer feedback faster, spot urgent issues, and turn reviews into clear action. You can start here with my partner link: {{tellio_link}}</textarea>
+							<div class="variable-row mt-3.5 flex flex-wrap gap-2">
+								<span class="variable-pill rounded-full bg-partner-primary-soft px-2.5 py-2 text-xs font-black text-partner-primary-dark">{{partner_name}}</span>
+								<span class="variable-pill rounded-full bg-partner-primary-soft px-2.5 py-2 text-xs font-black text-partner-primary-dark">{{tellio_link}}</span>
+								<span class="variable-pill rounded-full bg-partner-primary-soft px-2.5 py-2 text-xs font-black text-partner-primary-dark">{{business_name}}</span>
+							</div>
+						</div>
+					</section>
+
+					<aside>
+						<section class="panel qr-card grid justify-items-center rounded-[30px] border border-partner-line bg-white p-6 shadow-partner-card">
+							<div class="qr-frame grid h-[220px] w-[220px] place-items-center rounded-[30px] border border-partner-line bg-white shadow-[inset_0_0_0_14px_#fff]"><div class="qr-art grid h-[158px] w-[158px] place-items-center"><img src="../../static/emblem.svg" alt="" /></div></div>
+							<h3 class="mb-1.5 mt-[18px] font-headline text-lg tracking-[-0.04em]">Referral QR</h3>
+							<p class="mb-[18px] mt-0 text-center text-[13px] font-bold leading-[1.55] text-partner-muted">Use this on pitch decks, flyers, NFC cards, and follow-up conversations.</p>
+							<button class="ghost-button cursor-pointer rounded-[14px] border border-partner-line bg-white px-4 py-3 text-[13px] font-black text-partner-text" type="button">Download QR</button>
+						</section>
+
+						<section class="invite-card mt-[18px] overflow-hidden rounded-[30px] border border-partner-line bg-white shadow-partner-card">
+							<div class="panel-head flex items-start justify-between gap-4 border-b border-partner-line px-5 py-[18px]">
+								<h3>Submit a business lead</h3>
+								<p>Submit a warm lead for Tellio follow-up.</p>
+							</div>
+							<div class="form-grid grid grid-cols-2 gap-3.5 p-5 max-md:grid-cols-1">
+								<div class="field"><label class="mb-2 block text-xs font-black text-partner-muted">Business name</label><input class="w-full rounded-2xl border border-partner-line bg-[#fbfdfb] p-3.5 text-base font-bold text-partner-text outline-0" value="Maison Lagos" /></div>
+								<div class="field"><label class="mb-2 block text-xs font-black text-partner-muted">Contact person</label><input class="w-full rounded-2xl border border-partner-line bg-[#fbfdfb] p-3.5 text-base font-bold text-partner-text outline-0" value="Amara Okafor" /></div>
+								<div class="field"><label class="mb-2 block text-xs font-black text-partner-muted">Email</label><input class="w-full rounded-2xl border border-partner-line bg-[#fbfdfb] p-3.5 text-base font-bold text-partner-text outline-0" value="hello@maison.ng" /></div>
+								<div class="field"><label class="mb-2 block text-xs font-black text-partner-muted">Phone</label><input class="w-full rounded-2xl border border-partner-line bg-[#fbfdfb] p-3.5 text-base font-bold text-partner-text outline-0" value="+234 801 222 0191" /></div>
+								<div class="field full col-span-full"><label class="mb-2 block text-xs font-black text-partner-muted">Business category</label><select class="rounded-full border border-partner-line bg-white px-3 py-2.5 text-[13px] font-extrabold text-partner-text"><option>Hotel</option><option>Restaurant</option><option>Cafe</option><option>Events</option></select></div>
+								<div class="field full col-span-full"><label class="mb-2 block text-xs font-black text-partner-muted">Optional note</label><textarea class="min-h-[110px] w-full resize-y rounded-2xl border border-partner-line bg-[#fbfdfb] p-3.5 text-base font-bold leading-[1.65] text-partner-text outline-0">Boutique hotel with active Instagram presence. They asked about review monitoring and WhatsApp alerts.</textarea></div>
+							</div>
+							<div class="field-row flex items-center justify-end gap-2.5 border-t border-partner-line px-5 py-[18px]">
+								<button class="ghost-button cursor-pointer rounded-[14px] border border-partner-line bg-white px-4 py-3 text-[13px] font-black text-partner-text" type="button">Save lead</button>
+								<button class="primary-button cursor-pointer rounded-[14px] border-0 bg-partner-primary px-4 py-3 text-[13px] font-black text-white shadow-[0_16px_34px_rgba(22,156,35,0.2)]" type="button">Submit lead</button>
+							</div>
+						</section>
+					</aside>
+				</div>
+			</main>
+		</div>
+		<script>
+			(() => {
+				const nav = document.querySelector('.topbar');
+				let lastY = window.scrollY;
+				let ticking = false;
+
+				const updateNav = () => {
+					const currentY = window.scrollY;
+					const delta = currentY - lastY;
+
+					if (currentY < 180) {
+						nav?.classList.remove('nav-hidden');
+					} else if (delta > 14) {
+						nav?.classList.add('nav-hidden');
+					} else if (delta < -14) {
+						nav?.classList.remove('nav-hidden');
+					}
+
+					lastY = currentY;
+					ticking = false;
+				};
+
+				window.addEventListener('scroll', () => {
+					if (!ticking) {
+						window.requestAnimationFrame(updateNav);
+						ticking = true;
+					}
+				}, { passive: true });
+			})();
+		</script>
+	</body>
+</html>

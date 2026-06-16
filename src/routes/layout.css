@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap');
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@theme {
+	--color-partner-primary: #169c23;
+	--color-partner-primary-dark: #0f6f1a;
+	--color-partner-primary-soft: #edf9ef;
+	--color-partner-nav-dark: #2a2d28;
+	--color-partner-mint: #dff7e5;
+	--color-partner-bg: #f6f8f6;
+	--color-partner-warm: #fbfbf7;
+	--color-partner-surface: #ffffff;
+	--color-partner-text: #20251f;
+	--color-partner-muted: #6f776c;
+	--color-partner-line: #e3e8df;
+	--color-partner-amber: #f4b740;
+	--color-partner-blue: #5f7f9c;
+	--color-partner-coral: #f06449;
+	--font-headline: Sora, sans-serif;
+	--font-display: Sora, sans-serif;
+	--font-body: Manrope, sans-serif;
+	--font-label: Manrope, sans-serif;
+	--shadow-partner-card: 0 22px 60px rgba(25, 42, 29, 0.08);
+	--shadow-partner-nav: 0 24px 70px rgba(0, 0, 0, 0.24);
+	--shadow-partner-drawer: 0 34px 110px rgba(0, 0, 0, 0.42);
+	--shadow-partner-green: 0 16px 38px rgba(22, 156, 35, 0.28);
+}
+
+@layer base {
+	* {
+		box-sizing: border-box;
+	}
+
+	html {
+		background: #f6f8f6;
+	}
+
+	body {
+		margin: 0;
+		min-height: 100vh;
+		background:
+			radial-gradient(circle at 94% 4%, rgba(22, 156, 35, 0.09), transparent 28%),
+			radial-gradient(circle at 3% 86%, rgba(95, 127, 156, 0.12), transparent 26%), #f6f8f6;
+		color: #20251f;
+		font-family: Manrope, sans-serif;
+	}
+
+	button,
+	input,
+	textarea,
+	select {
+		font: inherit;
+	}
+
+	button,
+	a {
+		-webkit-tap-highlight-color: transparent;
+	}
+}
+
+@layer components {
+	.partner-soft-card {
+		background:
+			radial-gradient(circle at 88% 0%, rgba(22, 156, 35, 0.15), transparent 30%),
+			linear-gradient(135deg, #ffffff, #edf9ef);
+	}
+
+	.partner-nav-bg {
+		background:
+			radial-gradient(circle at 12% 0%, rgba(22, 156, 35, 0.22), transparent 24%),
+			linear-gradient(145deg, rgba(255, 255, 255, 0.1), transparent 34%), rgba(42, 45, 40, 0.95);
+	}
+
+	.partner-panel {
+		@apply overflow-hidden rounded-3xl border border-partner-line bg-white shadow-partner-card;
+	}
+
+	.partner-button {
+		@apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-[14px] px-4 py-3 text-[13px] font-black transition;
+	}
+
+	.partner-button-primary {
+		@apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-[14px] border-0 bg-partner-primary px-4 py-3 text-[13px] font-black text-white shadow-[0_16px_34px_rgba(22,156,35,0.2)] transition hover:bg-partner-primary-dark;
+	}
+
+	.partner-button-ghost {
+		@apply inline-flex min-h-11 cursor-pointer items-center justify-center rounded-[14px] border border-partner-line bg-white px-4 py-3 text-[13px] font-black text-partner-text transition hover:border-partner-primary/30 hover:bg-partner-primary-soft;
+	}
+
+	.status-pill {
+		@apply inline-flex w-max items-center rounded-full px-2.5 py-1.5 text-xs font-black whitespace-nowrap;
+	}
+
+	.status-paid {
+		@apply bg-partner-primary-soft text-partner-primary-dark;
+	}
+
+	.status-pending {
+		@apply bg-partner-amber/15 text-[#7a570f];
+	}
+
+	.status-info {
+		@apply bg-partner-blue/10 text-[#405c73];
+	}
+
+	.status-muted {
+		@apply bg-[#f1f1ed] text-partner-muted;
+	}
+
+	.status-danger {
+		@apply bg-partner-coral/10 text-[#9d321f];
+	}
+
+	.qr-box {
+		background:
+			linear-gradient(90deg, #20251f 10px, transparent 10px) 0 0 / 22px 22px,
+			linear-gradient(#20251f 10px, transparent 10px) 0 0 / 22px 22px,
+			#ffffff;
+	}
+}
+
+@keyframes activeNavDotPulse {
+	0%,
+	100% {
+		transform: scale(1);
+		box-shadow:
+			0 0 0 3px rgba(255, 255, 255, 0.18),
+			0 0 16px rgba(255, 255, 255, 0.62);
+	}
+	50% {
+		transform: scale(1.18);
+		box-shadow:
+			0 0 0 5px rgba(255, 255, 255, 0.12),
+			0 0 24px rgba(255, 255, 255, 0.9);
+	}
+}

@@ -1,0 +1,77 @@
+<svg width="675" height="612" viewBox="0 0 675 612" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Green chat bubble with heartbeat line</title>
+  <desc id="desc">A glossy green speech bubble emblem with a white pulse waveform across the center.</desc>
+
+  <defs>
+    <path id="bubbleShape" d="M336.7 70.5C197.1 70.5 86.2 156.9 86.2 295.8C86.2 347.4 101.9 395.5 128.8 434.2L90.9 532.2C87.3 541.5 96.1 550.5 105.5 547.4L210.6 514.9C248.7 536.1 293.2 548.1 340.5 548.1C479.6 548.1 589.8 441.4 589.8 309.2C589.8 177.4 476.4 70.5 336.7 70.5Z"/>
+
+    <linearGradient id="bubbleGradient" x1="146" y1="91" x2="531" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#CDEE36"/>
+      <stop offset="0.48" stop-color="#45DF58"/>
+      <stop offset="1" stop-color="#02B878"/>
+    </linearGradient>
+
+    <radialGradient id="topGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 114) rotate(53) scale(372 263)">
+      <stop offset="0" stop-color="#F1FF88" stop-opacity="0.9"/>
+      <stop offset="0.62" stop-color="#B9FF65" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="rimGradient" x1="136" y1="76" x2="544" y2="534" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F5FFC8" stop-opacity="0.62"/>
+      <stop offset="0.48" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#006E56" stop-opacity="0.30"/>
+    </linearGradient>
+
+    <linearGradient id="lowerShade" x1="336" y1="287" x2="336" y2="548" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#007842" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#005A58" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <filter id="bubbleShadow" x="52" y="50" width="572" height="522" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="11" stdDeviation="12" flood-color="#075B3C" flood-opacity="0.22"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#001B13" flood-opacity="0.18"/>
+    </filter>
+
+    <filter id="lineShadow" x="67" y="169" width="540" height="260" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="9" stdDeviation="6" flood-color="#005A33" flood-opacity="0.40"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="1.4" flood-color="#003923" flood-opacity="0.24"/>
+    </filter>
+
+    <clipPath id="bubbleClip">
+      <use href="#bubbleShape"/>
+    </clipPath>
+  </defs>
+
+  <!-- Bubble body -->
+  <g filter="url(#bubbleShadow)">
+    <use href="#bubbleShape" fill="url(#bubbleGradient)"/>
+  </g>
+
+  <!-- Gloss, shade, and depth overlays -->
+  <g clip-path="url(#bubbleClip)">
+    <rect x="64" y="54" width="552" height="508" fill="url(#topGlow)"/>
+    <path d="M80 295H602V558H82L128 434C101 396 86 348 80 295Z" fill="url(#lowerShade)"/>
+    <path d="M77 90C165 76 269 82 352 109C456 143 542 210 592 302V62H77V90Z" fill="#FFFFFF" fill-opacity="0.16"/>
+    <path d="M98 527L127 447C153 477 188 501 226 516L105 548C96 551 88 542 92 532L98 527Z" fill="#8CFF5D" fill-opacity="0.22"/>
+  </g>
+
+  <!-- Subtle outer rim -->
+  <use href="#bubbleShape" stroke="url(#rimGradient)" stroke-width="2.2"/>
+
+  <!-- Soft shadow under the pulse line -->
+  <g clip-path="url(#bubbleClip)" opacity="0.25" filter="url(#lineShadow)">
+    <path d="M86 321H178C195 321 202 316 211 300L229 269L289 410L349 209L423 380L457 322C465 310 473 307 486 307H590" stroke="#005B38" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Main white heartbeat line -->
+  <g clip-path="url(#bubbleClip)" filter="url(#lineShadow)">
+    <path d="M82 310H177C195 310 203 304 213 288L230 260L289 398L350 190L423 365L457 312C465 300 474 298 487 298H594" stroke="#F9FFF8" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M82 310H177C195 310 203 304 213 288L230 260L289 398L350 190L423 365L457 312C465 300 474 298 487 298H594" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Fine highlight on the pulse -->
+  <g clip-path="url(#bubbleClip)" opacity="0.46">
+    <path d="M82 300H177C194 300 202 295 211 280L229 252L289 390L350 183L423 357L456 305C465 292 474 290 487 290H594" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
